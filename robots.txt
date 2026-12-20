@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://changwonkim-3333.github.io/sitemap-index.xml
